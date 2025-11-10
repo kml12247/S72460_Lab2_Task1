@@ -33,7 +33,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main); // IMPORTANT
 
-// 2) Initialize references using findViewByld
+// 2) Initialize references using findViewById
         imgLogo = findViewById(R.id.imgLogo);
         edtName = findViewById(R.id.edtName);
         rgGender = findViewById(R.id.rgGender);
@@ -55,9 +55,9 @@ public class MainActivity extends AppCompatActivity {
         spnCountry.setAdapter(adapter);
 
     // 4) Button click listener (old style)
-        btnSubmit.setOnClickListener(new View.OnClickListener() {
+        btnSubmit.setOnClickListener(new View.OnClickListener(){
             @Override
-            public void onClick(View view) {
+            public void onClick(View view){
                 handleSubmit();
             }
         });
@@ -65,11 +65,11 @@ public class MainActivity extends AppCompatActivity {
         rgGender.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
             @Override
 
-            public void onCheckedChanged(RadioGroup group, int checkedld) {
+            public void onCheckedChanged(RadioGroup group, int checkedId) {
         // Change image for fun (requires drawable resources)
-                if (checkedld == R.id.rbMale) {
+                if (checkedId == R.id.rbMale) {
         // imgLogo.setlmageResource(R.drawable.ic_male);
-                } else if (checkedld == R.id.rbFemale) {
+                } else if (checkedId == R.id.rbFemale) {
         //imgLogo.setlmaetimageResource(R.drawable.ic female):
                 }
             }
